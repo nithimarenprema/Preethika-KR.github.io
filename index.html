@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Preethika K R — Computer Science student, full-stack developer and competitive programmer.">
+<title>Preethika K R | Developer Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223b;--text:#edf2ff;--muted:#aab6d0;--accent:#72e0c1;--blue:#8ba8ff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 85% 5%,#1c3150 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.5px}.brand span{color:var(--accent)}
+.links{display:flex;gap:22px;font-size:.9rem;color:var(--muted)}.links a:hover{color:var(--accent)}
+.hero{padding:95px 0 78px;display:grid;grid-template-columns:1.5fr .8fr;gap:50px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.05;margin:15px 0 18px;letter-spacing:-2px}
+h1 span{color:var(--accent)}.lead{font-size:1.1rem;color:var(--muted);max-width:690px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:var(--accent);color:#07151a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+.hero-card{background:linear-gradient(145deg,#1b2b49,#11192c);border:1px solid var(--line);padding:28px;border-radius:22px;box-shadow:0 20px 60px #0004}
+.avatar{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--blue));color:#07151a;font-size:1.8rem;font-weight:900;margin-bottom:18px}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.stat{background:#ffffff09;padding:14px;border-radius:12px}.stat strong{display:block;font-size:1.35rem;color:var(--accent)}.stat small{color:var(--muted)}
+section{padding:62px 0}.section-title{font-size:2rem;margin:0 0 8px}.section-sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(150deg,var(--panel),#101729);border:1px solid var(--line);padding:23px;border-radius:17px}
+.card h3{margin:0 0 8px;font-size:1.16rem}.card p{color:var(--muted);margin:8px 0}.taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.tag{font-size:.78rem;color:#cfe2ff;background:#8ba8ff17;border:1px solid #8ba8ff35;padding:5px 9px;border-radius:20px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skillbox{background:var(--panel);border:1px solid var(--line);padding:19px;border-radius:15px}.skillbox h3{font-size:1rem;color:var(--accent);margin:0 0 8px}.skillbox p{color:var(--muted);margin:0;font-size:.93rem}
+.project{position:relative;overflow:hidden}.project:before{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:#72e0c111;right:-55px;top:-55px}
+.project h3{max-width:90%}.project .type{font-size:.75rem;color:var(--accent);text-transform:uppercase;letter-spacing:1.2px;font-weight:700}
+.timeline{border-left:2px solid #72e0c155;padding-left:22px}.timeline-item{position:relative;margin-bottom:22px}.timeline-item:before{content:"";position:absolute;left:-29px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.muted{color:var(--muted)}.highlight{color:var(--accent);font-weight:700}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.contact-item{padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow-wrap:anywhere}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0 45px}.links{gap:12px;overflow:auto;font-size:.8rem}.grid,.skills,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:480px}.nav{gap:12px}.brand{white-space:nowrap}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav">
+<a class="brand" href="#home">PREETHIKA<span>.</span></a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+</div></nav>
+<main>
+<header class="wrap hero" id="home">
+<div>
+<div class="eyebrow">Computer Science & Engineering · Developer</div>
+<h1>Hi, I'm <span>Preethika K R.</span></h1>
+<p class="lead">A second-year Computer Science student who enjoys building full-stack applications, exploring AI-powered systems, and solving problems through competitive programming.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">Explore my work</a>
+<a class="btn" href="mailto:preethikakram@gmail.com">Contact me</a>
+<a class="btn" href="https://github.com/Preethika-KR" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+</div>
+<aside class="hero-card">
+<div class="avatar">PK</div>
+<h2 style="margin:0">Preethika K R</h2>
+<p class="muted" style="margin:4px 0">B.E. Computer Science and Engineering</p>
+<p class="muted">Kalaignar Karunanidhi Institute of Technology · Coimbatore</p>
+<div class="stat-grid">
+<div class="stat"><strong>8.75</strong><small>CGPA / 10</small></div>
+<div class="stat"><strong>AZ-900</strong><small>Azure Fundamentals</small></div>
+<div class="stat"><strong>1517</strong><small>Codeforces max rating</small></div>
+<div class="stat"><strong>4★</strong><small>CodeChef</small></div>
+</div>
+</aside>
+</header>
+
+<section id="about"><div class="wrap">
+<h2 class="section-title">About Me</h2><p class="section-sub">Curious by nature. Building with purpose.</p>
+<div class="card"><p>I am a second-year B.E. Computer Science and Engineering student with a strong foundation in programming, data structures, object-oriented programming, databases, and web development. I have worked on projects involving REST APIs, authentication, real-time communication, and AI-based multi-sensor concepts.</p><p>I am interested in software engineering, full-stack development, cloud technologies, and practical systems that solve real-world problems. I enjoy learning new technologies and continuously improving my problem-solving skills.</p></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2 class="section-title">Technical Skills</h2><p class="section-sub">Tools and technologies I work with.</p>
+<div class="skills">
+<div class="skillbox"><h3>Programming</h3><p>Java · Python · C · C++ · JavaScript · TypeScript · Go</p></div>
+<div class="skillbox"><h3>Web Development</h3><p>HTML · CSS · React.js · Node.js · Express.js · REST APIs · JWT · Socket.IO</p></div>
+<div class="skillbox"><h3>Databases</h3><p>MongoDB · MySQL · SQL</p></div>
+<div class="skillbox"><h3>AI & Machine Learning</h3><p>TensorFlow · PyTorch · scikit-learn · Computer Vision · Sensor Fusion</p></div>
+<div class="skillbox"><h3>Cloud</h3><p>Microsoft Azure Fundamentals · Azure Cloud Concepts</p></div>
+<div class="skillbox"><h3>Tools & Core Concepts</h3><p>Git · GitHub · Linux · VS Code · Postman · Keycloak · DSA · OOP</p></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2 class="section-title">Featured Projects</h2><p class="section-sub">Selected work across full-stack development and intelligent systems.</p>
+<div class="grid">
+<article class="card project">
+<div class="type">AI · Computer Vision · Disaster Response</div>
+<h3>AI-Based Multi-Sensor Human Detection & Life-Sign Identification</h3>
+<p>Designed an AI-based multi-sensor system concept to identify possible humans and signs of life beneath mud, soil, rubble, and collapsed structures.</p>
+<p>Explores sensor fusion across ground sensors and aerial/drone mapping, with GPS-based location prioritization to support rescue teams.</p>
+<p><span class="highlight">Decision framework:</span> Green — Likely Survivor · Orange — Status Unknown · White — No Reliable Detection.</p>
+<div class="taglist"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">TensorFlow / PyTorch</span><span class="tag">Sensor Fusion</span><span class="tag">Raspberry Pi / Jetson</span></div>
+</article>
+<article class="card project">
+<div class="type">Full-Stack Web Application</div>
+<h3>Movie Review Application</h3>
+<p>Developed a movie review platform with user authentication, movie listings, review submission, and a responsive user interface.</p>
+<p>Built and tested REST APIs for user, movie, and review operations, with MongoDB for persistent data storage.</p>
+<div class="taglist"><span class="tag">React.js</span><span class="tag">Spring Boot</span><span class="tag">MongoDB</span><span class="tag">REST APIs</span><span class="tag">Postman</span></div>
+</article>
+<article class="card project">
+<div class="type">Full-Stack · Real-Time Communication</div>
+<h3>MentorConnect</h3>
+<p>Developed a mentor discovery and goal-oriented mentorship platform supporting mentor search, profiles, and communication.</p>
+<p>Implemented real-time private chat using Socket.IO and secured platform access with JWT-based authentication.</p>
+<div class="taglist"><span class="tag">React.js</span><span class="tag">Spring Boot</span><span class="tag">Spring MVC</span><span class="tag">MongoDB</span><span class="tag">Socket.IO</span><span class="tag">JWT</span></div>
+</article>
+</div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2 class="section-title">Education</h2><p class="section-sub">Academic background.</p>
+<div class="timeline">
+<div class="timeline-item"><h3 style="margin:0">B.E. Computer Science and Engineering</h3><p class="muted" style="margin:3px 0">Kalaignar Karunanidhi Institute of Technology (KIT), Coimbatore</p><p class="muted" style="margin:3px 0">November 2025 – 2029 · <span class="highlight">CGPA: 8.75 / 10</span></p><p class="muted">Relevant coursework: Computer Architecture, Computer Networks, Operating Systems, Database Management Systems, Data Structures and Algorithms.</p></div>
+</div>
+</div></section>
+
+<section id="achievements"><div class="wrap">
+<h2 class="section-title">Competitive Programming & Achievements</h2><p class="section-sub">Consistent practice in algorithms and problem solving.</p>
+<div class="grid">
+<div class="card"><h3>LeetCode</h3><p><span class="highlight">1124</span> maximum rating · 50+ problems solved · Top 7.74% globally · Highest rank 374</p></div>
+<div class="card"><h3>Codeforces</h3><p><span class="highlight">1517</span> maximum rating · Specialist · 175+ problems solved · Highest rank 734</p></div>
+<div class="card"><h3>CodeChef</h3><p><span class="highlight">4★</span> · 167+ problems solved · Highest rating 1555</p></div>
+<div class="card"><h3>Other Platforms</h3><p>Participated in programming contests and practice on GeeksforGeeks and HackerRank.</p></div>
+</div>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+<h2 class="section-title">Certifications</h2><p class="section-sub">Professional learning and technical credentials.</p>
+<div class="grid">
+<div class="card"><h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3><p class="muted">Cloud concepts and Microsoft Azure fundamentals.</p></div>
+<div class="card"><h3>Cisco Networking Essentials</h3><p class="muted">Networking fundamentals.</p></div>
+<div class="card"><h3>Cisco Networking Essentials 2</h3><p class="muted">Further networking learning.</p></div>
+<div class="card"><h3>Deloitte Cybersecurity Job Simulation</h3><p class="muted">Forage · Cybersecurity job simulation.</p></div>
+<div class="card"><h3>ServiceNow Micro-Certification</h3><p class="muted">Low-code App Development.</p></div>
+<div class="card"><h3>CodeChef Badges</h3><p class="muted">Bronze & Silver badges.</p></div>
+<div class="card"><h3>Entrepreneurship Development & Innovation</h3><p class="muted">Certification in innovation and entrepreneurship.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 class="section-title">Let's Connect</h2><p class="section-sub">Open to learning opportunities, collaborations, and internships.</p>
+<div class="contact-grid">
+<div class="contact-item"><span class="muted">Email</span><br><a class="highlight" href="mailto:preethikakram@gmail.com">preethikakram@gmail.com</a></div>
+<div class="contact-item"><span class="muted">Phone</span><br>+91 9952281079</div>
+<div class="contact-item"><span class="muted">GitHub</span><br><a class="highlight" href="https://github.com/Preethika-KR" target="_blank" rel="noopener">github.com/Preethika-KR ↗</a></div>
+<div class="contact-item"><span class="muted">LinkedIn</span><br><a class="highlight" href="https://linkedin.com/in/preethika-kr" target="_blank" rel="noopener">linkedin.com/in/preethika-kr ↗</a></div>
+<div class="contact-item"><span class="muted">Location</span><br>Vellore, Tamil Nadu, India</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Preethika K R. Designed and built with care.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
